@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Help Desk - Reportar incidente</title>
+</head>
+<body>
+    <header>
+        <h1>Reportar incidente</h1>
+        <p>Formulario para registrar un nuevo ticket de soporte técnico.</p>
+
+        <nav aria-label="Navegación principal">
+            <ul>
+                <li><a href="index.html">Inicio</a></li>
+                <li><a href="reportar.html">Reportar incidente</a></li>
+                <li><a href="tickets.html">Ver tickets</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section aria-labelledby="formulario-incidente">
+            <h2 id="formulario-incidente">Datos del incidente</h2>
+
+            <form action="#" method="post">
+                <fieldset>
+                    <legend>Información del usuario</legend>
+
+                    <p>
+                        <label for="nombre">Nombre completo:</label>
+                        <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="80">
+                    </p>
+
+                    <p>
+                        <label for="correo">Correo electrónico:</label>
+                        <input type="email" id="correo" name="correo" required>
+                    </p>
+
+                    <p>
+                        <label for="area">Área o departamento:</label>
+                        <input type="text" id="area" name="area" required minlength="2" maxlength="60">
+                    </p>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Información del ticket</legend>
+
+                    <p>
+                        <label for="categoria">Categoría del incidente:</label>
+                        <select id="categoria" name="categoria" required>
+                            <option value="">Seleccione una categoría</option>
+                            <option value="hardware">Hardware</option>
+                            <option value="software">Software</option>
+                            <option value="red">Red</option>
+                        </select>
+                    </p>
+
+                    <p>
+                        <label for="titulo">Título del incidente:</label>
+                        <input type="text" id="titulo" name="titulo" required minlength="5" maxlength="100">
+                    </p>
+
+                    <p>Prioridad del incidente:</p>
+
+                    <p>
+                        <input type="radio" id="prioridad-alta" name="prioridad" value="alta" required>
+                        <label for="prioridad-alta">Alta</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="prioridad-media" name="prioridad" value="media">
+                        <label for="prioridad-media">Media</label>
+                    </p>
+
+                    <p>
+                        <input type="radio" id="prioridad-baja" name="prioridad" value="baja">
+                        <label for="prioridad-baja">Baja</label>
+                    </p>
+
+                    <p>
+                        <label for="fecha">Fecha del incidente:</label>
+                        <input type="date" id="fecha" name="fecha" required>
+                    </p>
+
+                    <p>
+                        <label for="descripcion">Descripción del incidente:</label>
+                        <textarea id="descripcion" name="descripcion" rows="6" required minlength="10" maxlength="500"></textarea>
+                    </p>
+                </fieldset>
+
+                <p>
+                    <button type="submit">Enviar ticket</button>
+                    <button type="reset">Limpiar formulario</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>Proyecto académico - Maquetación HTML5 semántica.</p>
+        <p><a href="https://github.com/carlxsval88/helpdesk-html">Repositorio GitHub del proyecto</a></p>
+    </footer>
+</body>
+</html>
