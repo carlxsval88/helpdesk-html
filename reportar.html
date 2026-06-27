@@ -4,13 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Help Desk - Reportar incidente</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <header>
+    <header class="site-header">
         <h1>Reportar incidente</h1>
         <p>Formulario para registrar un nuevo ticket de soporte técnico.</p>
 
-        <nav aria-label="Navegación principal">
+        <nav class="navbar" aria-label="Navegación principal">
             <ul>
                 <li><a href="index.html">Inicio</a></li>
                 <li><a href="reportar.html">Reportar incidente</a></li>
@@ -23,7 +24,7 @@
         <section aria-labelledby="formulario-incidente">
             <h2 id="formulario-incidente">Datos del incidente</h2>
 
-            <form action="#" method="post">
+            <form class="form-card" action="#" method="post">
                 <fieldset>
                     <legend>Información del usuario</legend>
 
@@ -90,8 +91,8 @@
                 </fieldset>
 
                 <p>
-                    <button type="submit">Enviar ticket</button>
-                    <button type="reset">Limpiar formulario</button>
+                    <button class="btn btn-primary" type="submit">Enviar ticket</button>
+                    <button class="btn btn-secondary" type="reset">Limpiar formulario</button>
                 </p>
             </form>
         </section>
